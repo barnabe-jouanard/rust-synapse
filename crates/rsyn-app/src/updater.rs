@@ -80,7 +80,7 @@ pub struct UpdaterConfig {
 impl Default for UpdaterConfig {
     fn default() -> Self {
         Self {
-            repo_owner: "Clascheurduturfu".to_string(),
+            repo_owner: "barnabe-jouanard".to_string(),
             repo_name: "rust-synapse".to_string(),
             asset_prefix: "rust-synapse".to_string(),
             platform_suffix: "windows-x86_64.zip".to_string(),
@@ -1439,14 +1439,14 @@ mod tests {
             "name": "Draft",
             "draft": true,
             "prerelease": false,
-            "html_url": "https://github.com/Clascheurduturfu/rust-synapse/releases/tag/v0.2.0-draft",
+            "html_url": "https://github.com/barnabe-jouanard/rust-synapse/releases/tag/v0.2.0-draft",
             "assets": [
               {
                 "id": 99,
                 "name": "rust-synapse-0.2.0-draft-windows-x86_64.zip",
                 "size": 1000,
-                "url": "https://api.github.com/repos/Clascheurduturfu/rust-synapse/releases/assets/99",
-                "browser_download_url": "https://github.com/Clascheurduturfu/rust-synapse/releases/download/v0.2.0-draft/rust-synapse-0.2.0-draft-windows-x86_64.zip",
+                "url": "https://api.github.com/repos/barnabe-jouanard/rust-synapse/releases/assets/99",
+                "browser_download_url": "https://github.com/barnabe-jouanard/rust-synapse/releases/download/v0.2.0-draft/rust-synapse-0.2.0-draft-windows-x86_64.zip",
                 "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
               }
             ]
@@ -1456,7 +1456,7 @@ mod tests {
             "name": "Bad tag",
             "draft": false,
             "prerelease": false,
-            "html_url": "https://github.com/Clascheurduturfu/rust-synapse/releases/tag/not-a-semver",
+            "html_url": "https://github.com/barnabe-jouanard/rust-synapse/releases/tag/not-a-semver",
             "assets": []
           },
           {
@@ -1464,14 +1464,14 @@ mod tests {
             "name": "Beta 9",
             "draft": false,
             "prerelease": true,
-            "html_url": "https://github.com/Clascheurduturfu/rust-synapse/releases/tag/v0.1.1-beta.9",
+            "html_url": "https://github.com/barnabe-jouanard/rust-synapse/releases/tag/v0.1.1-beta.9",
             "assets": [
               {
                 "id": 10,
                 "name": "rust-synapse-0.1.1-beta.9-windows-x86_64.zip",
                 "size": 1024,
-                "url": "https://api.github.com/repos/Clascheurduturfu/rust-synapse/releases/assets/10",
-                "browser_download_url": "https://github.com/Clascheurduturfu/rust-synapse/releases/download/v0.1.1-beta.9/rust-synapse-0.1.1-beta.9-windows-x86_64.zip",
+                "url": "https://api.github.com/repos/barnabe-jouanard/rust-synapse/releases/assets/10",
+                "browser_download_url": "https://github.com/barnabe-jouanard/rust-synapse/releases/download/v0.1.1-beta.9/rust-synapse-0.1.1-beta.9-windows-x86_64.zip",
                 "digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
               }
             ]
@@ -1481,14 +1481,14 @@ mod tests {
             "name": "Beta 10",
             "draft": false,
             "prerelease": true,
-            "html_url": "https://github.com/Clascheurduturfu/rust-synapse/releases/tag/v0.1.1-beta.10",
+            "html_url": "https://github.com/barnabe-jouanard/rust-synapse/releases/tag/v0.1.1-beta.10",
             "assets": [
               {
                 "id": 11,
                 "name": "rust-synapse-0.1.1-beta.10-windows-x86_64.zip",
                 "size": 2048,
-                "url": "https://api.github.com/repos/Clascheurduturfu/rust-synapse/releases/assets/11",
-                "browser_download_url": "https://github.com/Clascheurduturfu/rust-synapse/releases/download/v0.1.1-beta.10/rust-synapse-0.1.1-beta.10-windows-x86_64.zip",
+                "url": "https://api.github.com/repos/barnabe-jouanard/rust-synapse/releases/assets/11",
+                "browser_download_url": "https://github.com/barnabe-jouanard/rust-synapse/releases/download/v0.1.1-beta.10/rust-synapse-0.1.1-beta.10-windows-x86_64.zip",
                 "digest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
               }
             ]
@@ -1498,14 +1498,14 @@ mod tests {
             "name": "v0.1.0",
             "draft": false,
             "prerelease": false,
-            "html_url": "https://github.com/Clascheurduturfu/rust-synapse/releases/tag/v0.1.0",
+            "html_url": "https://github.com/barnabe-jouanard/rust-synapse/releases/tag/v0.1.0",
             "assets": [
               {
                 "id": 1,
                 "name": "rust-synapse-0.1.0-windows-x86_64.zip",
                 "size": 512,
-                "url": "https://api.github.com/repos/Clascheurduturfu/rust-synapse/releases/assets/1",
-                "browser_download_url": "https://github.com/Clascheurduturfu/rust-synapse/releases/download/v0.1.0/rust-synapse-0.1.0-windows-x86_64.zip",
+                "url": "https://api.github.com/repos/barnabe-jouanard/rust-synapse/releases/assets/1",
+                "browser_download_url": "https://github.com/barnabe-jouanard/rust-synapse/releases/download/v0.1.0/rust-synapse-0.1.0-windows-x86_64.zip",
                 "digest": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
               }
             ]
@@ -1559,8 +1559,8 @@ mod tests {
             "tag_name": "v0.2.0-beta.1", "draft": false, "prerelease": true, "html_url": "",
             "assets": [{
               "id": 1, "name": "rust-synapse-0.2.0-beta.1-windows-x86_64.zip", "size": 100,
-              "url": "https://api.github.com/repos/Clascheurduturfu/rust-synapse/releases/assets/1",
-              "browser_download_url": "https://github.com/Clascheurduturfu/rust-synapse/releases/download/v0.2.0-beta.1/rust-synapse-0.2.0-beta.1-windows-x86_64.zip",
+              "url": "https://api.github.com/repos/barnabe-jouanard/rust-synapse/releases/assets/1",
+              "browser_download_url": "https://github.com/barnabe-jouanard/rust-synapse/releases/download/v0.2.0-beta.1/rust-synapse-0.2.0-beta.1-windows-x86_64.zip",
               "digest": "sha256:1111111111111111111111111111111111111111111111111111111111111111"
             }]
           },
@@ -1568,8 +1568,8 @@ mod tests {
             "tag_name": "v0.2.0", "draft": false, "prerelease": false, "html_url": "",
             "assets": [{
               "id": 2, "name": "rust-synapse-0.2.0-windows-x86_64.zip", "size": 100,
-              "url": "https://api.github.com/repos/Clascheurduturfu/rust-synapse/releases/assets/2",
-              "browser_download_url": "https://github.com/Clascheurduturfu/rust-synapse/releases/download/v0.2.0/rust-synapse-0.2.0-windows-x86_64.zip",
+              "url": "https://api.github.com/repos/barnabe-jouanard/rust-synapse/releases/assets/2",
+              "browser_download_url": "https://github.com/barnabe-jouanard/rust-synapse/releases/download/v0.2.0/rust-synapse-0.2.0-windows-x86_64.zip",
               "digest": "sha256:2222222222222222222222222222222222222222222222222222222222222222"
             }]
           }
@@ -1628,8 +1628,8 @@ mod tests {
             .contains("missing"));
 
         let dup = r#"[{"tag_name":"v0.2.0","draft":false,"prerelease":false,"assets":[
-          {"id":1,"name":"rust-synapse-0.2.0-windows-x86_64.zip","size":10,"url":"https://api.github.com/repos/Clascheurduturfu/rust-synapse/releases/assets/1","browser_download_url":"https://github.com/Clascheurduturfu/rust-synapse/releases/download/v0.2.0/rust-synapse-0.2.0-windows-x86_64.zip"},
-          {"id":2,"name":"rust-synapse-0.2.0-windows-x86_64.zip","size":10,"url":"https://api.github.com/repos/Clascheurduturfu/rust-synapse/releases/assets/2","browser_download_url":"https://github.com/Clascheurduturfu/rust-synapse/releases/download/v0.2.0/rust-synapse-0.2.0-windows-x86_64.zip"}
+          {"id":1,"name":"rust-synapse-0.2.0-windows-x86_64.zip","size":10,"url":"https://api.github.com/repos/barnabe-jouanard/rust-synapse/releases/assets/1","browser_download_url":"https://github.com/barnabe-jouanard/rust-synapse/releases/download/v0.2.0/rust-synapse-0.2.0-windows-x86_64.zip"},
+          {"id":2,"name":"rust-synapse-0.2.0-windows-x86_64.zip","size":10,"url":"https://api.github.com/repos/barnabe-jouanard/rust-synapse/releases/assets/2","browser_download_url":"https://github.com/barnabe-jouanard/rust-synapse/releases/download/v0.2.0/rust-synapse-0.2.0-windows-x86_64.zip"}
         ]}]"#;
         assert!(select_best_release(dup, &installed, UpdateChannel::Stable, &cfg)
             .unwrap_err()
@@ -1637,7 +1637,7 @@ mod tests {
 
         let big = format!(
             r#"[{{"tag_name":"v0.2.0","draft":false,"prerelease":false,"assets":[
-              {{"id":1,"name":"rust-synapse-0.2.0-windows-x86_64.zip","size":{},"url":"https://api.github.com/repos/Clascheurduturfu/rust-synapse/releases/assets/1","browser_download_url":"https://github.com/Clascheurduturfu/rust-synapse/releases/download/v0.2.0/rust-synapse-0.2.0-windows-x86_64.zip"}}
+              {{"id":1,"name":"rust-synapse-0.2.0-windows-x86_64.zip","size":{},"url":"https://api.github.com/repos/barnabe-jouanard/rust-synapse/releases/assets/1","browser_download_url":"https://github.com/barnabe-jouanard/rust-synapse/releases/download/v0.2.0/rust-synapse-0.2.0-windows-x86_64.zip"}}
             ]}}]"#,
             MAX_ASSET_BYTES + 1
         );
@@ -1674,7 +1674,7 @@ mod tests {
     fn redirect_strips_auth_and_blocks_untrusted_hosts_and_404_rolling() {
         let mut responses = HashMap::new();
         responses.insert(
-            "https://api.github.com/repos/Clascheurduturfu/rust-synapse/releases/assets/1".into(),
+            "https://api.github.com/repos/barnabe-jouanard/rust-synapse/releases/assets/1".into(),
             HttpResponse {
                 status: 302,
                 location: Some("https://objects.githubusercontent.com/file.zip".into()),
@@ -1692,7 +1692,7 @@ mod tests {
         let t = MockTransport { responses, seen_auth: RefCell::new(Vec::new()) };
         let bytes = fetch_with_redirects(
             &t,
-            "https://api.github.com/repos/Clascheurduturfu/rust-synapse/releases/assets/1",
+            "https://api.github.com/repos/barnabe-jouanard/rust-synapse/releases/assets/1",
             "application/octet-stream",
             Some("Bearer secret"),
             1024,
@@ -1707,7 +1707,7 @@ mod tests {
         // Untrusted redirect host blocked
         let mut bad = HashMap::new();
         bad.insert(
-            "https://api.github.com/repos/Clascheurduturfu/rust-synapse/releases/assets/1".into(),
+            "https://api.github.com/repos/barnabe-jouanard/rust-synapse/releases/assets/1".into(),
             HttpResponse {
                 status: 302,
                 location: Some("https://evil.example.com/payload.zip".into()),
@@ -1717,7 +1717,7 @@ mod tests {
         let t_bad = MockTransport { responses: bad, seen_auth: RefCell::new(Vec::new()) };
         assert!(fetch_with_redirects(
             &t_bad,
-            "https://api.github.com/repos/Clascheurduturfu/rust-synapse/releases/assets/1",
+            "https://api.github.com/repos/barnabe-jouanard/rust-synapse/releases/assets/1",
             "application/octet-stream",
             None,
             1024,
@@ -1729,13 +1729,13 @@ mod tests {
         // 404 rolling release deletion fails cleanly
         let mut gone = HashMap::new();
         gone.insert(
-            "https://api.github.com/repos/Clascheurduturfu/rust-synapse/releases/assets/1".into(),
+            "https://api.github.com/repos/barnabe-jouanard/rust-synapse/releases/assets/1".into(),
             HttpResponse { status: 404, location: None, body: Vec::new() },
         );
         let t_gone = MockTransport { responses: gone, seen_auth: RefCell::new(Vec::new()) };
         assert!(fetch_with_redirects(
             &t_gone,
-            "https://api.github.com/repos/Clascheurduturfu/rust-synapse/releases/assets/1",
+            "https://api.github.com/repos/barnabe-jouanard/rust-synapse/releases/assets/1",
             "application/octet-stream",
             None,
             1024,
@@ -1864,8 +1864,8 @@ mod tests {
             asset_id: 1,
             asset_name: "rust-synapse-0.2.0-windows-x86_64.zip".into(),
             asset_size: 4,
-            asset_api_url: "https://api.github.com/repos/Clascheurduturfu/rust-synapse/releases/assets/1".into(),
-            browser_download_url: "https://github.com/Clascheurduturfu/rust-synapse/releases/download/v0.2.0/rust-synapse-0.2.0-windows-x86_64.zip".into(),
+            asset_api_url: "https://api.github.com/repos/barnabe-jouanard/rust-synapse/releases/assets/1".into(),
+            browser_download_url: "https://github.com/barnabe-jouanard/rust-synapse/releases/download/v0.2.0/rust-synapse-0.2.0-windows-x86_64.zip".into(),
             expected_sha256: None,
             checksums_asset_url: None,
         };
