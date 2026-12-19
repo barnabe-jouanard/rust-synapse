@@ -7,11 +7,11 @@
 **Lightweight, open-source Razer Synapse recreation in Rust for Windows**
 
 <p>
-  <a href="https://github.com/Clascheurduturfu/rust-synapse/releases/latest">
-    <img src="https://img.shields.io/github/v/release/Clascheurduturfu/rust-synapse?label=stable&color=44D62C&style=flat-square" alt="Stable Release" />
+  <a href="https://github.com/barnabe-jouanard/rust-synapse/releases/latest">
+    <img src="https://img.shields.io/github/v/release/barnabe-jouanard/rust-synapse?label=stable&color=44D62C&style=flat-square" alt="Stable Release" />
   </a>
-  <a href="https://github.com/Clascheurduturfu/rust-synapse/releases">
-    <img src="https://img.shields.io/github/v/release/Clascheurduturfu/rust-synapse?include_prereleases&label=preview&color=FD8611&style=flat-square" alt="Preview Release" />
+  <a href="https://github.com/barnabe-jouanard/rust-synapse/releases">
+    <img src="https://img.shields.io/github/v/release/barnabe-jouanard/rust-synapse?include_prereleases&label=preview&color=FD8611&style=flat-square" alt="Preview Release" />
   </a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-1f1f1f?style=flat-square&logo=windows&logoColor=44D62C" alt="Windows 10/11 x64" />
   <img src="https://img.shields.io/badge/built%20with-Rust%20%2B%20egui-1f1f1f?style=flat-square&logo=rust&logoColor=44D62C" alt="Rust + egui" />
@@ -20,7 +20,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/Clascheurduturfu/rust-synapse/releases">Download</a> ·
+  <a href="https://github.com/barnabe-jouanard/rust-synapse/releases">Download</a> ·
   <a href="#tested-hardware-4-devices">Tested Hardware</a> ·
   <a href="#share-feedback--submit-your-razer-peripheral">Add Your Device CLI</a> ·
   <a href="#in-app-updates-stable--preview">In-App Updater</a> ·
@@ -60,7 +60,7 @@ Other Razer HID devices fall back to generic detection and Windows host-level re
 
 ## Share Feedback & Submit Your Razer Peripheral
 
-Feedback, bug reports, and new peripheral reports are very welcome on [**GitHub Issues**](https://github.com/Clascheurduturfu/rust-synapse/issues)!
+Feedback, bug reports, and new peripheral reports are very welcome on [**GitHub Issues**](https://github.com/barnabe-jouanard/rust-synapse/issues)!
 
 If your Razer device isn't fully supported yet (or shows weird behavior), you can capture a shareable, strictly read-only snapshot using **`rsyn-snapshot.exe`** (bundled in every release ZIP) and attach it via the [Device Support & Feedback issue form](.github/ISSUE_TEMPLATE/device-support.md):
 
